@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="An editable, accessible, print-ready memorial service program for families and funeral-home volunteers.">
+  <meta name="theme-color" content="#3f6353">
   <title>Memorial Service Program · Eleanor M. Hart</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,9 +20,10 @@
       </div>
       <div class="toolbar-actions">
         <button id="print-button" type="button" class="button button-primary">Print program</button>
+        <a class="button button-secondary" href="sample.html">View sample</a>
         <button id="reset-button" type="button" class="button button-secondary">Restore sample</button>
       </div>
-      <p class="toolbar-hint">Click any text to edit it. Changes are saved in this browser. Use Print or your browser&rsquo;s print command when ready.</p>
+      <p id="edit-hint" class="toolbar-hint">Click the program text to edit it. Changes are saved in this browser. On a shared computer, choose Restore sample when you are finished.</p>
       <p id="save-status" class="save-status" role="status" aria-live="polite">Ready to edit.</p>
     </div>
   </header>
@@ -32,7 +35,7 @@
         <h1 id="person-name" data-editable contenteditable="true" spellcheck="true" aria-label="Name of the person being remembered">Eleanor M. Hart</h1>
         <p id="life-dates" class="life-dates" data-editable contenteditable="true" spellcheck="true" aria-label="Life dates">1938 &ndash; 2026</p>
         <div class="ornament" aria-hidden="true"><span></span></div>
-        <div id="service-details" class="service-details" data-editable contenteditable="true" spellcheck="true" aria-label="Service date, time, location, and officiant">
+        <div id="service-details" class="service-details" data-editable contenteditable="true" spellcheck="true" role="textbox" aria-multiline="true" aria-label="Service date, time, location, and officiant">
           <p><strong>Memorial Service</strong></p>
           <p>Saturday, June 13, 2026 &middot; 11:00 a.m.</p>
           <p>Linden Grove Community Church<br>218 Linden Avenue &middot; Bloomington, Indiana</p>
@@ -42,8 +45,8 @@
       </header>
 
       <section id="order-of-service" class="program-section" aria-labelledby="order-heading">
-        <h2 id="order-heading">Order of Service</h2>
-        <div id="order-content" class="editable" data-editable contenteditable="true" spellcheck="true" aria-label="Order of service" aria-multiline="true">
+        <h2 id="order-heading" data-editable contenteditable="true" spellcheck="true">Order of Service</h2>
+        <div id="order-content" class="editable" data-editable contenteditable="true" spellcheck="true" role="textbox" aria-label="Order of service" aria-multiline="true">
           <ol class="service-list">
             <li>
               <span class="service-title">Prelude</span>
@@ -95,8 +98,8 @@
       </section>
 
       <section id="readings" class="program-section" aria-labelledby="readings-heading">
-        <h2 id="readings-heading">Readings</h2>
-        <div id="readings-content" class="editable" data-editable contenteditable="true" spellcheck="true" aria-label="Readings" aria-multiline="true">
+        <h2 id="readings-heading" data-editable contenteditable="true" spellcheck="true">Readings</h2>
+        <div id="readings-content" class="editable" data-editable contenteditable="true" spellcheck="true" role="textbox" aria-label="Readings" aria-multiline="true">
           <article class="reading">
             <h3>Psalm 23</h3>
             <p class="reading-source">King James Version</p>
@@ -122,8 +125,8 @@
       </section>
 
       <section id="music" class="program-section" aria-labelledby="music-heading">
-        <h2 id="music-heading">Music</h2>
-        <div id="music-content" class="editable" data-editable contenteditable="true" spellcheck="true" aria-label="Music" aria-multiline="true">
+        <h2 id="music-heading" data-editable contenteditable="true" spellcheck="true">Music</h2>
+        <div id="music-content" class="editable" data-editable contenteditable="true" spellcheck="true" role="textbox" aria-label="Music" aria-multiline="true">
           <p class="music-intro">Eleanor loved hymns she could sing from memory. Her family chose these pieces to invite everyone into the service, whether by singing or by listening.</p>
           <ul class="music-list">
             <li>
@@ -152,7 +155,7 @@
       </section>
 
       <section id="photos" class="program-section" aria-labelledby="photos-heading">
-        <h2 id="photos-heading">Photos &amp; Memories</h2>
+        <h2 id="photos-heading" data-editable contenteditable="true" spellcheck="true">Photos &amp; Memories</h2>
         <div id="photos-content">
           <div class="photo-grid">
             <figure data-photo>
@@ -171,14 +174,14 @@
         </div>
         <div class="photo-controls no-print">
           <label for="photo-input">Add photos from this device</label>
-          <input id="photo-input" type="file" accept="image/*" multiple>
-          <p class="hint">Choose up to three images. They stay in this browser tab, are never uploaded, and will appear in the printed program for this session.</p>
+          <input id="photo-input" type="file" accept="image/*" multiple aria-describedby="photo-hint">
+          <p id="photo-hint" class="hint">Choose up to three images. They stay in this browser tab, are never uploaded, and print for this session. Give each file a descriptive name so screen readers can announce the photo clearly.</p>
         </div>
       </section>
 
       <section id="acknowledgments" class="program-section" aria-labelledby="acknowledgments-heading">
-        <h2 id="acknowledgments-heading">Acknowledgments</h2>
-        <div id="acknowledgments-content" class="editable" data-editable contenteditable="true" spellcheck="true" aria-label="Acknowledgments" aria-multiline="true">
+        <h2 id="acknowledgments-heading" data-editable contenteditable="true" spellcheck="true">Acknowledgments</h2>
+        <div id="acknowledgments-content" class="editable" data-editable contenteditable="true" spellcheck="true" role="textbox" aria-label="Acknowledgments" aria-multiline="true">
           <p>The family is deeply grateful to Rev. Naomi Brooks for her steady presence, and to the musicians, readers, and volunteers of Linden Grove Community Church who made this service possible.</p>
           <p>Thank you to the neighbors who filled the porch with food, to the friends who drove long distances, and to everyone who has held the family in prayer. Your kindness has carried us.</p>
           <p>Memorial gifts may be made to the Linden Grove Public Library children&rsquo;s collection or to the Linden Grove Community Church garden fund.</p>

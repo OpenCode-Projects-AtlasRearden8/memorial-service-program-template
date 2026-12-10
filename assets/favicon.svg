@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="faviconTitle">
+  <title id="faviconTitle">Memorial program</title>
+  <rect width="64" height="64" rx="14" fill="#3f6353"/>
+  <rect x="17" y="17" width="30" height="30" rx="3" fill="none" stroke="#f4ead7" stroke-width="2" opacity="0.8" transform="rotate(45 32 32)"/>
+  <circle cx="32" cy="32" r="7" fill="#d3b06c"/>
+  <circle cx="32" cy="32" r="3" fill="#f4ead7"/>
+</svg>

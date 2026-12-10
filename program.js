@@ -11,6 +11,7 @@
   const photoFigures = Array.from(document.querySelectorAll("[data-photo]"));
   const objectUrls = new Map();
   let saveTimer;
+  let isResetting = false;
 
   function setStatus(message) {
     if (status) {
@@ -120,7 +121,7 @@
   restoreDraft();
 
   document.addEventListener("input", (event) => {
-    if (event.target.closest("[data-editable]")) {
+    if (event.target instanceof Element && event.target.closest("[data-editable]")) {
       queueSave();
     }
   });
@@ -146,6 +147,7 @@
       return;
     }
 
+    isResetting = true;
     location.reload();
   });
 
@@ -155,7 +157,17 @@
 
   window.addEventListener("beforeprint", saveDraft);
 
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "hidden" && !isResetting) {
+      saveDraft();
+    }
+  });
+
   window.addEventListener("pagehide", () => {
+    if (!isResetting) {
+      saveDraft();
+    }
+
     objectUrls.forEach((url) => URL.revokeObjectURL(url));
     objectUrls.clear();
   });
