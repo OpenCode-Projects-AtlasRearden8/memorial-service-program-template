@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="workshopTitle workshopDesc">
+  <title id="workshopTitle">Workshop memory</title>
+  <desc id="workshopDesc">A tidy woodworking bench with hand tools, lumber, and a warm window.</desc>
+  <rect width="800" height="600" fill="#e9dfcc"/>
+  <rect x="48" y="52" width="264" height="212" rx="6" fill="#fbf7ee" stroke="#b9aa91" stroke-width="8"/>
+  <rect x="64" y="68" width="232" height="180" fill="#dbe5df"/>
+  <path d="M64 196 Q140 170 206 194 T296 188 V248 H64Z" fill="#a9bda2"/>
+  <path d="M64 224 Q150 204 220 224 T296 218 V248 H64Z" fill="#78987d"/>
+  <circle cx="252" cy="112" r="28" fill="#e4c477"/>
+  <rect x="48" y="264" width="264" height="16" rx="4" fill="#b9aa91"/>
+  <rect x="366" y="94" width="382" height="174" rx="6" fill="#d6c6aa" stroke="#b9aa91" stroke-width="6"/>
+  <g fill="#f5efe3" stroke="#9a8a70" stroke-width="3">
+    <circle cx="420" cy="138" r="9"/>
+    <circle cx="468" cy="138" r="9"/>
+    <circle cx="516" cy="138" r="9"/>
+    <circle cx="564" cy="138" r="9"/>
+    <circle cx="612" cy="138" r="9"/>
+    <circle cx="660" cy="138" r="9"/>
+    <circle cx="708" cy="138" r="9"/>
+    <circle cx="420" cy="186" r="9"/>
+    <circle cx="468" cy="186" r="9"/>
+    <circle cx="516" cy="186" r="9"/>
+    <circle cx="564" cy="186" r="9"/>
+    <circle cx="612" cy="186" r="9"/>
+    <circle cx="660" cy="186" r="9"/>
+    <circle cx="708" cy="186" r="9"/>
+  </g>
+  <g stroke="#7c5c40" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M388 128 V198"/>
+    <path d="M388 128 Q364 112 350 132"/>
+    <path d="M436 120 V196 Q436 214 458 214"/>
+    <path d="M496 122 V196"/>
+    <path d="M496 122 L520 104"/>
+    <path d="M586 126 V196"/>
+    <path d="M586 126 Q610 112 626 132"/>
+    <path d="M676 122 V198"/>
+    <path d="M676 198 L700 198"/>
+  </g>
+  <rect x="342" y="214" width="406" height="18" rx="4" fill="#b9aa91"/>
+  <rect x="0" y="432" width="800" height="168" fill="#a9825b"/>
+  <rect x="0" y="432" width="800" height="18" fill="#8f6a48"/>
+  <path d="M0 486 Q140 476 280 486 T560 486 T800 480" fill="none" stroke="#97714c" stroke-width="5" opacity="0.55"/>
+  <path d="M0 540 Q170 530 340 540 T680 540 T800 534" fill="none" stroke="#97714c" stroke-width="5" opacity="0.55"/>
+  <rect x="86" y="356" width="184" height="76" rx="6" fill="#7c5c40"/>
+  <rect x="98" y="368" width="160" height="20" rx="3" fill="#a9825b"/>
+  <rect x="98" y="398" width="160" height="20" rx="3" fill="#a9825b"/>
+  <rect x="354" y="394" width="250" height="38" rx="4" fill="#d3b06c"/>
+  <rect x="354" y="394" width="250" height="10" rx="4" fill="#c09d5a"/>
+  <g stroke="#5b5f59" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M662 404 L736 404"/>
+    <path d="M700 362 L700 446"/>
+    <path d="M678 372 L722 436"/>
+  </g>
+  <g>
+    <rect x="482" y="292" width="106" height="30" rx="5" fill="#4f6d60"/>
+    <rect x="470" y="322" width="130" height="30" rx="5" fill="#a8736f"/>
+    <rect x="492" y="352" width="86" height="24" rx="5" fill="#d3b06c"/>
+  </g>
+  <g fill="#3f6353" opacity="0.55">
+    <circle cx="222" cy="312" r="4"/>
+    <circle cx="250" cy="300" r="3"/>
+    <circle cx="276" cy="314" r="4"/>
+  </g>
+</svg>

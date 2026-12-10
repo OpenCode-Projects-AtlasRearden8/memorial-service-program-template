@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="gardenTitle gardenDesc">
+  <title id="gardenTitle">Garden memory</title>
+  <desc id="gardenDesc">A calm garden with a winding path, flowers, a fence, and morning light.</desc>
+  <rect width="800" height="600" fill="#f3ead8"/>
+  <circle cx="648" cy="118" r="58" fill="#e4c477" opacity="0.9"/>
+  <path d="M0 334 Q150 265 310 326 T800 300 V600 H0Z" fill="#a9bda2"/>
+  <path d="M0 406 Q170 338 360 402 T800 374 V600 H0Z" fill="#78987d"/>
+  <path d="M0 504 Q210 452 410 504 T800 480 V600 H0Z" fill="#5e8068"/>
+  <path d="M300 600 Q365 480 345 410 Q410 470 462 600Z" fill="#e8d8b9"/>
+  <path d="M324 600 Q374 500 356 438 Q398 486 430 600Z" fill="#d9c5a4" opacity="0.7"/>
+  <g fill="#f6f0df" stroke="#6b836e" stroke-width="5">
+    <path d="M90 470 V400"/>
+    <path d="M130 490 V408"/>
+    <path d="M665 484 V414"/>
+    <path d="M705 500 V420"/>
+  </g>
+  <g>
+    <circle cx="90" cy="388" r="24" fill="#c97d72"/>
+    <circle cx="112" cy="376" r="16" fill="#e0a06f"/>
+    <circle cx="72" cy="374" r="17" fill="#ddb56d"/>
+    <circle cx="130" cy="394" r="22" fill="#b97786"/>
+    <circle cx="150" cy="382" r="15" fill="#e2b678"/>
+    <circle cx="665" cy="400" r="25" fill="#d0a05f"/>
+    <circle cx="689" cy="388" r="16" fill="#b9828b"/>
+    <circle cx="646" cy="386" r="17" fill="#c97d72"/>
+    <circle cx="705" cy="408" r="22" fill="#ddb56d"/>
+    <circle cx="726" cy="396" r="15" fill="#b97786"/>
+  </g>
+  <g stroke="#6b836e" stroke-width="4" fill="none" opacity="0.85">
+    <path d="M48 470 Q86 438 126 468"/>
+    <path d="M596 474 Q630 444 666 472"/>
+    <path d="M700 486 Q728 460 760 482"/>
+  </g>
+  <g fill="#f8f3e6">
+    <rect x="24" y="350" width="12" height="92" rx="4"/>
+    <rect x="360" y="346" width="12" height="96" rx="4"/>
+    <rect x="24" y="370" width="348" height="10" rx="4"/>
+    <rect x="24" y="412" width="348" height="10" rx="4"/>
+  </g>
+  <g fill="#5e8068" opacity="0.8">
+    <path d="M500 470 Q548 430 596 470 Q548 490 500 470Z"/>
+    <path d="M512 458 Q548 426 584 458 Q548 472 512 458Z" fill="#6f9077"/>
+  </g>
+  <g fill="#3f6353" opacity="0.55">
+    <circle cx="238" cy="300" r="4"/>
+    <circle cx="262" cy="286" r="3"/>
+    <circle cx="284" cy="304" r="4"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+{
+  "name": "memorial-service-program-template",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An offline, accessible, print-ready memorial service program template for families and funeral-home volunteers.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

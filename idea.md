@@ -1,0 +1,6 @@
+Problem: Grieving families and volunteer funeral-home staff must assemble a readable memorial-service program quickly, often by retyping readings and song titles into a cramped Word template late at night before a morning service.
+Who: Families arranging a service themselves, church volunteers, and small funeral homes without a designer on staff.
+Today: They copy a previous program or download a Word/Canva template, then fight page breaks, tiny fonts, missing alt text, and inconsistent margins, which adds stress and can produce unreadable large-print copies for older guests.
+Alternatives: Microsoft Word memorial-program templates and Canva funeral-program templates. Word templates break when text is edited and rarely include print-specific CSS or accessible structure; Canva needs an account, internet access, and exported image files, so it is not local-first and is hard to correct after printing.
+Why this wins: A single offline HTML file with calm defaults, large type, semantic headings, editable text sections, and dedicated print CSS keeps content in plain text, prints consistently on letter paper, and stays readable by screen readers without accounts, a build step, or a CDN.
+VERDICT: BUILD

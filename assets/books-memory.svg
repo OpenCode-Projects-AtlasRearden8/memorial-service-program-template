@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="booksTitle booksDesc">
+  <title id="booksTitle">Reading memory</title>
+  <desc id="booksDesc">A stack of books, a cup of tea, and a plant near a sunny window.</desc>
+  <rect width="800" height="600" fill="#f1e8d8"/>
+  <rect x="58" y="54" width="316" height="270" rx="6" fill="#fbf7ee" stroke="#cbbfa9" stroke-width="8"/>
+  <rect x="74" y="70" width="284" height="238" fill="#dfe8df"/>
+  <path d="M74 70 H358 V308 H74Z" fill="#e8d9b8" opacity="0.35"/>
+  <path d="M74 250 Q168 214 246 246 T358 236 V308 H74Z" fill="#9fb59a" opacity="0.7"/>
+  <path d="M74 282 Q160 254 250 278 T358 268 V308 H74Z" fill="#78987d" opacity="0.75"/>
+  <circle cx="306" cy="124" r="36" fill="#e4c477"/>
+  <rect x="58" y="324" width="316" height="16" rx="4" fill="#cbbfa9"/>
+  <rect x="0" y="438" width="800" height="162" fill="#b78f63"/>
+  <path d="M0 470 Q200 456 400 470 T800 462" fill="none" stroke="#a57d53" stroke-width="5" opacity="0.55"/>
+  <path d="M0 524 Q220 510 440 524 T800 516" fill="none" stroke="#a57d53" stroke-width="5" opacity="0.55"/>
+  <rect x="396" y="488" width="22" height="96" fill="#8a6647"/>
+  <rect x="418" y="488" width="22" height="96" fill="#9d7852"/>
+  <rect x="440" y="488" width="22" height="96" fill="#b08a5e"/>
+  <rect x="396" y="568" width="66" height="16" rx="3" fill="#7c5c40"/>
+  <rect x="306" y="516" width="210" height="34" rx="4" fill="#4f6d60"/>
+  <rect x="292" y="550" width="238" height="34" rx="4" fill="#a8736f"/>
+  <rect x="318" y="584" width="196" height="16" rx="4" fill="#d3b06c"/>
+  <g>
+    <rect x="576" y="486" width="116" height="72" rx="10" fill="#fbf7ee" stroke="#cbbfa9" stroke-width="4"/>
+    <path d="M692 502 Q730 506 716 540 Q708 558 686 546" fill="none" stroke="#cbbfa9" stroke-width="8"/>
+    <ellipse cx="634" cy="492" rx="46" ry="10" fill="#d9c5a4"/>
+    <path d="M612 476 Q620 458 636 470 Q646 454 658 474" fill="none" stroke="#8a9b83" stroke-width="5" opacity="0.8"/>
+  </g>
+  <g>
+    <path d="M676 428 Q684 366 716 332" fill="none" stroke="#5e8068" stroke-width="8"/>
+    <path d="M716 332 Q752 320 766 352 Q736 370 708 354Z" fill="#6f9077"/>
+    <path d="M700 384 Q664 370 646 396 Q678 418 704 400Z" fill="#78987d"/>
+    <path d="M688 420 Q720 400 748 418 Q728 448 692 440Z" fill="#5e8068"/>
+    <path d="M664 450 H724 L712 500 H676Z" fill="#b97786"/>
+  </g>
+  <g fill="#3f6353" opacity="0.55">
+    <circle cx="210" cy="366" r="4"/>
+    <circle cx="238" cy="352" r="3"/>
+    <circle cx="264" cy="368" r="4"/>
+  </g>
+</svg>

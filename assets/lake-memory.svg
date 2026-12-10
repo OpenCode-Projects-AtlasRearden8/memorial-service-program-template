@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="lakeTitle lakeDesc">
+  <title id="lakeTitle">Lake memory</title>
+  <desc id="lakeDesc">A quiet lake at sunrise with hills, a wooden dock, and birds in the sky.</desc>
+  <defs>
+    <linearGradient id="lakeSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dfe8e5"/>
+      <stop offset="1" stop-color="#f4e6c9"/>
+    </linearGradient>
+    <linearGradient id="lakeWater" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#91aaa8"/>
+      <stop offset="1" stop-color="#5f7f80"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#lakeSky)"/>
+  <circle cx="590" cy="150" r="64" fill="#e9c577" opacity="0.9"/>
+  <path d="M0 260 Q140 196 300 252 T600 236 Q700 218 800 252 V362 H0Z" fill="#8da588"/>
+  <path d="M0 300 Q180 250 360 296 T800 282 V380 H0Z" fill="#648271"/>
+  <rect y="342" width="800" height="258" fill="url(#lakeWater)"/>
+  <path d="M0 356 Q180 338 360 354 T800 344" fill="none" stroke="#c8d4c8" stroke-width="3" opacity="0.65"/>
+  <g fill="#f4e6c9" opacity="0.55">
+    <ellipse cx="590" cy="392" rx="54" ry="5"/>
+    <ellipse cx="570" cy="420" rx="32" ry="3"/>
+    <ellipse cx="618" cy="446" rx="22" ry="2"/>
+  </g>
+  <g fill="#405c50">
+    <path d="M100 360 L410 360 L410 374 L126 374 Z"/>
+    <rect x="118" y="374" width="10" height="72"/>
+    <rect x="206" y="374" width="10" height="72"/>
+    <rect x="294" y="374" width="10" height="72"/>
+    <rect x="382" y="374" width="10" height="72"/>
+    <rect x="118" y="362" width="10" height="10"/>
+  </g>
+  <g stroke="#405c50" stroke-width="4" fill="none" opacity="0.9">
+    <path d="M142 342 Q150 338 158 342"/>
+    <path d="M168 330 Q176 326 184 330"/>
+    <path d="M124 322 Q132 318 140 322"/>
+  </g>
+  <g fill="#3e5e50">
+    <path d="M672 420 Q726 376 780 420 Q726 442 672 420Z"/>
+    <path d="M690 406 Q726 382 760 406 Q726 420 690 406Z" fill="#4e705f"/>
+  </g>
+  <g fill="#4e705f" opacity="0.8">
+    <path d="M700 520 Q742 492 780 520 Q742 536 700 520Z"/>
+    <path d="M62 508 Q100 484 138 508 Q100 520 62 508Z"/>
+  </g>
+  <g fill="none" stroke="#5a6e68" stroke-width="3" opacity="0.55">
+    <path d="M304 236 Q320 246 336 236"/>
+    <path d="M366 220 Q380 230 394 220"/>
+    <path d="M432 246 Q446 256 460 246"/>
+  </g>
+</svg>
