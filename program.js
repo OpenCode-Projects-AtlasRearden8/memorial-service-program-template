@@ -9,8 +9,8 @@
   const resetButton = document.getElementById("reset-button");
   const photoInput = document.getElementById("photo-input");
   const photoFigures = Array.from(document.querySelectorAll("[data-photo]"));
+  const objectUrls = new Map();
   let saveTimer;
-  let objectUrls = [];
 
   function setStatus(message) {
     if (status) {
@@ -85,9 +85,6 @@
       return;
     }
 
-    objectUrls.forEach((url) => URL.revokeObjectURL(url));
-    objectUrls = [];
-
     images.forEach((file, index) => {
       const figure = photoFigures[index];
       const image = figure ? figure.querySelector("img") : null;
@@ -96,13 +93,19 @@
         return;
       }
 
+      const previousUrl = objectUrls.get(figure);
+
+      if (previousUrl) {
+        URL.revokeObjectURL(previousUrl);
+      }
+
       const url = URL.createObjectURL(file);
       const cleanName = file.name
         .replace(/\.[^.]+$/, "")
         .replace(/[_-]+/g, " ")
         .trim();
 
-      objectUrls.push(url);
+      objectUrls.set(figure, url);
       image.src = url;
       image.alt = cleanName ? "Family photo: " + cleanName : "Family photo";
     });
@@ -154,5 +157,6 @@
 
   window.addEventListener("pagehide", () => {
     objectUrls.forEach((url) => URL.revokeObjectURL(url));
+    objectUrls.clear();
   });
 })();
